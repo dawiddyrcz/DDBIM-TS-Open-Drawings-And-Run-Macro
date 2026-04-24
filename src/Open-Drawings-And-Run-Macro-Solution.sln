@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenDrawingsAndRunMacro", "OpenDrawingsAndRunMacro\OpenDrawingsAndRunMacro.csproj", "{2290ED35-39B3-4AB2-BCC7-B7CD38E876AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenDrawingsAndRunMacro_InstallerClass", "OpenDrawingsAndRunMacro_InstallerClass\OpenDrawingsAndRunMacro_InstallerClass.csproj", "{B80D1FB4-A7BB-4134-84F1-EBBB6D44B6D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenDrawingsAndRunMacro_Plugin", "OpenDrawingsAndRunMacro_Plugin\OpenDrawingsAndRunMacro_Plugin.csproj", "{8F91B994-12BC-433B-B2FA-6F68583C4E9E}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "OpenDrawingsAndRunMacro_Setup", "OpenDrawingsAndRunMacro_Setup\OpenDrawingsAndRunMacro_Setup.vdproj", "{0ECC0183-2AF4-DB33-7778-B8449A453447}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2290ED35-39B3-4AB2-BCC7-B7CD38E876AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2290ED35-39B3-4AB2-BCC7-B7CD38E876AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B80D1FB4-A7BB-4134-84F1-EBBB6D44B6D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B80D1FB4-A7BB-4134-84F1-EBBB6D44B6D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F91B994-12BC-433B-B2FA-6F68583C4E9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F91B994-12BC-433B-B2FA-6F68583C4E9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ECC0183-2AF4-DB33-7778-B8449A453447}.Debug|Any CPU.ActiveCfg = Debug
+		{0ECC0183-2AF4-DB33-7778-B8449A453447}.Debug|Any CPU.Build.0 = Debug
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C10E44A-E288-4AA2-90DA-761FD6FFEDFF}
+	EndGlobalSection
+EndGlobal
